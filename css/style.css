@@ -1,0 +1,17 @@
+/* Error: Can't find stylesheet to import.
+ *   ,
+ * 9 | @import 'base/ _animations.scss';  // اصلاح typo: animatios → animations
+ *   |         ^^^^^^^^^^^^^^^^^^^^^^^^
+ *   '
+ *   sass/main.scss 9:9  root stylesheet */
+
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: Can't find stylesheet to import.\a   \2577 \a 9 \2502  @import 'base/ _animations.scss';  // \627 \635 \644 \627 \62d  typo: animatios \2192  animations\a   \2502          ^^^^^^^^^^^^^^^^^^^^^^^^\a   \2575 \a   sass/main.scss 9:9  root stylesheet";
+}

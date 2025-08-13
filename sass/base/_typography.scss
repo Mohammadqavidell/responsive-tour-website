@@ -1,0 +1,36 @@
+.text-box{
+    color: $color-white ;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+.heading-primary{
+    backface-visibility: hidden;
+    text-transform: uppercase;
+font-weight: 400;
+margin-bottom: 6rem;
+    .heading-primary-main{
+display: block;
+font-size: 6rem;
+letter-spacing: 3.5rem;
+animation: moveInleft 1s ease-out;
+    }
+
+    .heading-primary-sub{
+      display: block;
+      font-size: 2rem;
+      letter-spacing: 1.74rem;
+      animation: moveInright 1s ease-out;
+    }
+}
+}
+  body {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 1.7;
+  color: $color-gray;
+  box-sizing: border-box;
+  padding: 3%;
+}
